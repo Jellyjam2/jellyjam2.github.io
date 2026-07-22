@@ -6,14 +6,14 @@ Welcome to Lumina Architect. We build advanced digital solutions, automated syst
 
 ---
 
-## 🛠️ Our Core Capabilities
+##  Our Core Capabilities
 * **System Integration**: Seamless multi-platform data provisioning.
 * **Security & Automation**: Streamlined identity structures and secure credential workflows.
 * **Cloud Solutions**: Custom architecture optimized for scale and performance.
 
 ---
 
-## 🚀 Projects & Development
+##  Projects & Development
 Our active codebases, repository forks, and deployment packages are fully managed right here under our global GitHub organization footprint. 
 
 * **Status**: Application Phase & Cloud Architecture Deployment
