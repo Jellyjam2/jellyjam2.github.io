@@ -18,7 +18,7 @@ Our active codebases, repository forks, and deployment packages are fully manage
 
 * **Status**: Application Phase & Cloud Architecture Deployment
 * **Location**: South Africa
-* **Contact & Support**: admin@gmail.com *(Update this with your actual application email)*
+* **Contact & Support**: architect.lumina@proton.me
 
 ---
 *© 2026 Lumina Architect. All rights reserved.*
